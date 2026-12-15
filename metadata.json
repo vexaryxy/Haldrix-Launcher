@@ -1,0 +1,5 @@
+{
+  "name": "Haldrix Launcher",
+  "description": "Web companion and management console for Haldrix / LeviLauncher (Minecraft Bedrock Edition launcher, instance manager, mods, content, and version catalog).",
+  "requestFramePermissions": []
+}

@@ -1,0 +1,64 @@
+@import "tailwindcss";
+
+:root {
+  --accent: #10B981;
+  --accent-soft: rgba(16, 185, 129, 0.14);
+  --accent-heading: #047857;
+  --accent-fg: #047857;
+  --bg: #F4F4F5;
+  --surface: #FFFFFF;
+  --surface-muted: #FAFAFA;
+  --outline: #E4E4E7;
+  --text-primary: #18181B;
+  --text-secondary: #52525B;
+  --navbar-bg: #FFFFFF;
+}
+
+.dark {
+  --bg: #18181B;
+  --surface: #27272A;
+  --surface-muted: #1F1F23;
+  --outline: #3F3F46;
+  --text-primary: #FAFAFA;
+  --text-secondary: #A1A1AA;
+  --navbar-bg: #1F1F23;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html, body, #root {
+  height: 100%;
+  margin: 0;
+  padding: 0;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  background-color: var(--bg);
+  color: var(--text-primary);
+  -webkit-font-smoothing: antialiased;
+}
+
+.launcher-card {
+  background-color: var(--surface);
+  border: 1px solid var(--outline);
+  border-radius: 16px;
+}
+
+.launcher-card-glass {
+  backdrop-filter: blur(18px);
+  -webkit-backdrop-filter: blur(18px);
+}
+
+.launcher-scroll::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+.launcher-scroll::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.launcher-scroll::-webkit-scrollbar-thumb {
+  background: rgba(128, 128, 128, 0.3);
+  border-radius: 999px;
+}
